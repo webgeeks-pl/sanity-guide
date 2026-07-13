@@ -108,7 +108,7 @@ Należy podać pełny link do filmu. Przykłady:
 
 **Jak zdobyć link do Mux:**
  
-1. Zaloguj się do panelu Mux ([dashboard.mux.com](dashboard.mux.com)).
+1. Zaloguj się do panelu Mux ([dashboard.mux.com](https://dashboard.mux.com)).
 2. Przejdź do zakładki "Video" → "Assets".
 3. Kliknij na wybrany film.
 4. Skopiuj "Playback ID" (nie "Asset ID").

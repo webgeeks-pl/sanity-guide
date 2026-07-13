@@ -5,6 +5,7 @@ const config: Config = {
   title: 'Przewodnik Sanity',
   tagline: 'Instrukcja obsługi CMS',
   url: 'https://webgeeks-pl.github.io',
+  organizationName: "webgeeks-pl",
   baseUrl: '/sanity-guide',
   projectName: 'sanity-guide',
   deploymentBranch: 'gh-pages',
