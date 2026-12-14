@@ -4,5 +4,5 @@ sidebar_position: 8
 ---
 
 Napisz do mnie: 
-- michael@webkrakow.pl
+- michael@webgeeks.pl
 - webgeeks_pl@proton.me
